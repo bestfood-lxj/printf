@@ -1,0 +1,1 @@
+gcc -O0 -Wall -Wno-format -Wno-format-security demo-printf.c -o build/demo-printf && ./build/demo-printf
